@@ -1,0 +1,11 @@
+{
+  "mapStyles": [
+    {
+      "id": "satellite_style",
+      "label": "Satellite",
+      "url": "mapbox://styles/mapbox/satellite-v9",
+      "icon": "data:image/png;base64,..."
+    }
+  ],
+  "mapStylesReplaceDefault": false
+}
